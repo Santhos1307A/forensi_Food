@@ -1,0 +1,65 @@
+============================================
+  ForensiFood AI - Setup Guide for New Users
+============================================
+
+Hey! Follow these simple steps to run ForensiFood on your laptop.
+
+
+STEP 1: Install Node.js (if you don't have it)
+-----------------------------------------------
+- Download from: https://nodejs.org
+- Install the LTS version (v18 or higher)
+- After install, open Command Prompt/Terminal and verify:
+    node --version
+    npm --version
+
+
+STEP 2: Extract the ZIP
+------------------------
+- Extract the ForensiFood-AI.zip to any folder on your laptop
+- Open Command Prompt/Terminal
+- Navigate to the extracted folder:
+    cd path\to\ForensiFood-AI
+
+
+STEP 3: Install Dependencies
+-----------------------------
+- Run this command (it may take 1-2 minutes):
+    npm install
+
+
+STEP 4: Get Your Own Gemini API Key (FREE)
+-------------------------------------------
+- Go to: https://aistudio.google.com/app/apikey
+- Sign in with your Google account
+- Click "Create API Key"
+- Copy the key
+
+
+STEP 5: Create the .env.local File
+------------------------------------
+- In the project root folder, create a file named: .env.local
+- Add this line (replace with YOUR key):
+
+    VITE_GEMINI_API_KEY=paste_your_api_key_here
+
+- Save the file
+
+
+STEP 6: Run the App!
+---------------------
+    npm run dev
+
+- This starts BOTH the frontend and backend together
+- Open your browser and go to: http://localhost:5173
+- The first account you register gets ADMIN access!
+
+
+============================================
+  That's it! You're ready to go. 🚀
+============================================
+
+TROUBLESHOOTING:
+- If "npm install" fails, try: npm install --force
+- If port 5173 is busy, Vite will suggest another port
+- Make sure your Gemini API key is valid and has quota
